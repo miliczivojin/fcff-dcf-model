@@ -1,32 +1,32 @@
 import yfinance as yf
 from datetime import datetime
 
-COMPANY = yf.Ticker("SIE.DE")
+COMPANY = yf.Ticker("EEE.AT")
 COLUMN_MAPPING = {
-    "current_assets": ["current_assets", "total_current_assets"],
-    "current_liabilities": ["current_liabilities", "total_current_liabilities"],
-    "cash_equivalents": ["cash_and_cash_equivalents"],
+    "current_assets": ["Current Assets", "Total Current Assets"],
+    "current_liabilities": ["Current Liabilities", "Total Current Liabilities"],
+    "cash_equivalents": ["Cash And Cash Equivalents"],
     "short_term_investments": [
-        "other_short_term_investments",
-        "short_term_investments",
-        "marketable_securities",
+        "Other Short Term Investments",
+        "Short Term Investments",
+        "Marketable Securities",
     ],
     "cash_and_investments": [
-        "cash_cash_equivalents_and_short_term_investments",
-        "cash_and_short_term_investments",
+        "Cash Cash Equivalents And Short Term Investments",
+        "Cash And Short Term Investments",
     ],
-    "restricted_cash": ["restricted_cash"],
+    "restricted_cash": ["Restricted Cash"],
     "current_debt": [
-        "current_debt_and_capital_lease_obligation",
-        "current_debt",
-        "current_capital_lease_obligation",
+        "Current Debt And Capital Lease Obligation",
+        "Current Debt",
+        "Current Capital Lease Obligation",
     ],
     "total_debt": [
-        "total_debt",
-        "long_term_debt_and_capital_lease_obligation",
+        "Total Debt",
+        "Long Term Debt And Capital Lease Obligation",
     ],
-    "minority_interest": ["minority_interest"],
-    "preferred_stock": ["preferred_stock_equity"],
+    "minority_interest": ["Minority Interest"],
+    "preferred_stock": ["Preferred Stock Equity"],
 }
 
 CURRENT_YEAR = datetime.now().year

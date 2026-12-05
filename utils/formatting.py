@@ -21,4 +21,4 @@ def format_value(value):
         return "-"
 
     scale, unit = calculate_scale(value)
-    return f"{value / scale:.2f}{unit[0] if unit else ""}"
+    return f"{value / scale:.2f}{unit[0] if unit else ''}"
