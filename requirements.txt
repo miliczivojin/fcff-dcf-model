@@ -4,5 +4,4 @@ yfinance
 requests
 openpyxl
 lxml
-matplotlib
 jupyter
