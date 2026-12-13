@@ -2,6 +2,7 @@ import yfinance as yf
 from datetime import datetime
 
 COMPANY = yf.Ticker("META")
+CURRENT_YEAR = datetime.now().year
 FINANCIAL_FIELD_ALIASES = {
     # Tekuća imovina i gotovina
     "current_assets": ["current_assets", "total_current_assets"],
@@ -92,28 +93,4 @@ CURRENCY_IMF_CODE = {
     "MYR": "MYS",
     "SAR": "SAU",
     "ILS": "ISR",
-}
-
-CURRENT_YEAR = datetime.now().year
-
-PERIOD_LABELS = {
-    "0q": "Current Quarter",
-    "+1q": "Next Quarter",
-    "0y": f"Current Year ({CURRENT_YEAR})",
-    "+1y": f"Next Year ({CURRENT_YEAR + 1})",
-}
-
-COLORS = {
-    "red": "#B22222",
-    "blue": "#0070BB",
-    "green": "#004525",
-    "gray": "#9E9E9E",
-}
-
-COLOR_RATINGS = {
-    "Strong Buy": "#004525",
-    "Buy": "#03C03C",
-    "Hold": "#E4D00A",
-    "Underperform": "#CC5500",
-    "Strong Sell": "#B22222",
 }
