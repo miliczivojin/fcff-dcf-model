@@ -81,8 +81,8 @@ requirements.txt       Python packages
    ```python
    COMPANY = yf.Ticker("META")
    ```
-2. Write your projections in the projections cell of the notebook (`df_proj`): revenue growth, EBIT margin, D&A and
-   capex as a share of revenue, for each of the five forecast years.
+2. Write your projections in the projections cell of the notebook (`df_proj`): revenue growth, EBIT margin, D&A, capex
+   and NCWC as a share of revenue, for each of the five forecast years.
 3. Run all cells in order (Restart & Run All).
 4. Review the checks at the end: terminal value share, terminal ROIC and the multiples table.
 
