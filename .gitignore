@@ -6,6 +6,7 @@ __pycache__/
 
 data/damodaran_companies.csv
 data/damodaran_industry_betas.csv
+data/stocks.csv
 
 code/cfa_charts.ipynb
 utils/charts.py
